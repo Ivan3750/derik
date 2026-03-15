@@ -21,8 +21,8 @@ const Index = () => {
       <TestimonialsSection />
       <AboutSection />
       <BookingSection />
-      <CtaSection />
-      <LocationSection />
+{/*       <CtaSection />
+ */}      <LocationSection />
       <FooterSection />
     </div>
   );

@@ -20,7 +20,7 @@ const StatsSection = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ ...transition, delay: i * 0.1 }}
-            className="text-center md:text-left"
+            className="text-center "
           >
             <span className="font-display italic text-5xl md:text-6xl lg:text-7xl text-accent tracking-tighter">
               {stat.value}

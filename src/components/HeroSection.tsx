@@ -23,7 +23,7 @@ const HeroSection = () => {
         transition={{ ...transition, delay: 0.2 }}
         className="absolute top-0 left-0 right-0 flex items-center justify-between section-padding py-6 z-10"
       >
-        <span className="font-display italic text-lg text-foreground tracking-tight">Derik</span>
+        <span className="font-display italic text-lg text-foreground tracking-tight">Frisør Derik</span>
         <div className="flex gap-6 md:gap-8">
           <a href="#ydelser" className="text-label hover:text-foreground transition-colors duration-300">Ydelser</a>
           <a href="#galleri" className="text-label hover:text-foreground transition-colors duration-300">Galleri</a>

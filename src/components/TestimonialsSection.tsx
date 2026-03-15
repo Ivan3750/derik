@@ -46,7 +46,7 @@ const TestimonialsSection = () => {
             transition={{ ...transition, delay: i * 0.1 }}
             className="bg-background p-8 md:p-10 flex flex-col justify-between"
           >
-            <p className="text-foreground text-sm leading-[1.8] mb-10 font-display italic text-lg">
+            <p className="text-foreground text-md leading-[1.8] mb-10 font-display  text-lg">
               "{t.quote}"
             </p>
             <div>

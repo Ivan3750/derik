@@ -46,7 +46,7 @@ const AboutSection = () => {
       </div>
 
       {/* Full-width image */}
-      <motion.div
+     {/*  <motion.div
         initial={{ opacity: 0, scale: 1.02 }}
         whileInView={{ opacity: 1, scale: 1 }}
         viewport={{ once: true, margin: "-100px" }}
@@ -58,7 +58,7 @@ const AboutSection = () => {
           alt="Derik frisør interiør"
           className="w-full h-full object-cover grayscale contrast-110"
         />
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 };
